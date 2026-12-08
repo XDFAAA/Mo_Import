@@ -17,6 +17,7 @@ namespace MoImport
 
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.tlpMain = new System.Windows.Forms.TableLayoutPanel();
             this.grpInput = new System.Windows.Forms.GroupBox();
             this.tlpInput = new System.Windows.Forms.TableLayoutPanel();
@@ -62,6 +63,7 @@ namespace MoImport
             this.progressBar = new System.Windows.Forms.ToolStripProgressBar();
             this.lblLastAction = new System.Windows.Forms.ToolStripStatusLabel();
             this.btnOpenLogDir = new System.Windows.Forms.ToolStripStatusLabel();
+            this.toolTipMain = new System.Windows.Forms.ToolTip(this.components);
             this.tlpMain.SuspendLayout();
             this.grpInput.SuspendLayout();
             this.tlpInput.SuspendLayout();
@@ -94,8 +96,8 @@ namespace MoImport
             this.tlpMain.Name = "tlpMain";
             this.tlpMain.Padding = new System.Windows.Forms.Padding(10, 8, 10, 0);
             this.tlpMain.RowCount = 5;
-            this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
+            this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 112F));
+            this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 152F));
             this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 46F));
             this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tlpMain.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
@@ -104,23 +106,19 @@ namespace MoImport
             // 
             // grpInput
             // 
-            this.grpInput.AutoSize = true;
-            this.grpInput.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.grpInput.Controls.Add(this.tlpInput);
             this.grpInput.Dock = System.Windows.Forms.DockStyle.Fill;
             this.grpInput.Location = new System.Drawing.Point(13, 11);
             this.grpInput.Margin = new System.Windows.Forms.Padding(3, 3, 3, 6);
             this.grpInput.Name = "grpInput";
-            this.grpInput.Padding = new System.Windows.Forms.Padding(8, 6, 8, 8);
-            this.grpInput.Size = new System.Drawing.Size(1038, 100);
+            this.grpInput.Padding = new System.Windows.Forms.Padding(8, 6, 8, 6);
+            this.grpInput.Size = new System.Drawing.Size(1038, 103);
             this.grpInput.TabIndex = 0;
             this.grpInput.TabStop = false;
             this.grpInput.Text = "1. 匯入條件設定";
             // 
             // tlpInput
             // 
-            this.tlpInput.AutoSize = true;
-            this.tlpInput.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.tlpInput.ColumnCount = 2;
             this.tlpInput.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
             this.tlpInput.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
@@ -132,17 +130,17 @@ namespace MoImport
             this.tlpInput.Location = new System.Drawing.Point(8, 22);
             this.tlpInput.Name = "tlpInput";
             this.tlpInput.RowCount = 2;
-            this.tlpInput.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpInput.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpInput.Size = new System.Drawing.Size(1022, 70);
+            this.tlpInput.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpInput.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpInput.Size = new System.Drawing.Size(1022, 75);
             this.tlpInput.TabIndex = 0;
             // 
             // lblMoTitle
             // 
             this.lblMoTitle.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblMoTitle.AutoSize = true;
-            this.lblMoTitle.Location = new System.Drawing.Point(3, 9);
-            this.lblMoTitle.Margin = new System.Windows.Forms.Padding(3, 6, 6, 6);
+            this.lblMoTitle.Location = new System.Drawing.Point(3, 10);
+            this.lblMoTitle.Margin = new System.Windows.Forms.Padding(3, 4, 6, 4);
             this.lblMoTitle.Name = "lblMoTitle";
             this.lblMoTitle.Size = new System.Drawing.Size(75, 17);
             this.lblMoTitle.TabIndex = 0;
@@ -150,23 +148,21 @@ namespace MoImport
             // 
             // flpMoRow
             // 
-            this.flpMoRow.AutoSize = true;
-            this.flpMoRow.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.flpMoRow.Controls.Add(this.txtMoNo);
             this.flpMoRow.Controls.Add(this.lblRouteBadge);
             this.flpMoRow.Dock = System.Windows.Forms.DockStyle.Fill;
             this.flpMoRow.Location = new System.Drawing.Point(84, 0);
             this.flpMoRow.Margin = new System.Windows.Forms.Padding(0);
             this.flpMoRow.Name = "flpMoRow";
-            this.flpMoRow.Size = new System.Drawing.Size(938, 35);
+            this.flpMoRow.Size = new System.Drawing.Size(938, 37);
             this.flpMoRow.TabIndex = 1;
             this.flpMoRow.WrapContents = false;
             // 
             // txtMoNo
             // 
             this.txtMoNo.CharacterCasing = System.Windows.Forms.CharacterCasing.Upper;
-            this.txtMoNo.Location = new System.Drawing.Point(3, 5);
-            this.txtMoNo.Margin = new System.Windows.Forms.Padding(3, 5, 10, 5);
+            this.txtMoNo.Location = new System.Drawing.Point(3, 6);
+            this.txtMoNo.Margin = new System.Windows.Forms.Padding(3, 6, 10, 4);
             this.txtMoNo.MaxLength = 20;
             this.txtMoNo.Name = "txtMoNo";
             this.txtMoNo.Size = new System.Drawing.Size(220, 24);
@@ -178,8 +174,8 @@ namespace MoImport
             this.lblRouteBadge.AutoSize = true;
             this.lblRouteBadge.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(242)))), ((int)(((byte)(245)))));
             this.lblRouteBadge.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(110)))), ((int)(((byte)(125)))));
-            this.lblRouteBadge.Location = new System.Drawing.Point(233, 5);
-            this.lblRouteBadge.Margin = new System.Windows.Forms.Padding(0, 5, 3, 5);
+            this.lblRouteBadge.Location = new System.Drawing.Point(233, 6);
+            this.lblRouteBadge.Margin = new System.Windows.Forms.Padding(0, 6, 3, 4);
             this.lblRouteBadge.Name = "lblRouteBadge";
             this.lblRouteBadge.Padding = new System.Windows.Forms.Padding(10, 4, 10, 4);
             this.lblRouteBadge.Size = new System.Drawing.Size(185, 25);
@@ -190,8 +186,8 @@ namespace MoImport
             // 
             this.lblFileTitle.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblFileTitle.AutoSize = true;
-            this.lblFileTitle.Location = new System.Drawing.Point(3, 44);
-            this.lblFileTitle.Margin = new System.Windows.Forms.Padding(3, 6, 6, 6);
+            this.lblFileTitle.Location = new System.Drawing.Point(3, 47);
+            this.lblFileTitle.Margin = new System.Windows.Forms.Padding(3, 4, 6, 4);
             this.lblFileTitle.Name = "lblFileTitle";
             this.lblFileTitle.Size = new System.Drawing.Size(75, 17);
             this.lblFileTitle.TabIndex = 2;
@@ -199,8 +195,6 @@ namespace MoImport
             // 
             // tlpFileRow
             // 
-            this.tlpFileRow.AutoSize = true;
-            this.tlpFileRow.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.tlpFileRow.ColumnCount = 4;
             this.tlpFileRow.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tlpFileRow.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 118F));
@@ -211,12 +205,12 @@ namespace MoImport
             this.tlpFileRow.Controls.Add(this.lblSheetTitle, 2, 0);
             this.tlpFileRow.Controls.Add(this.cboSheet, 3, 0);
             this.tlpFileRow.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpFileRow.Location = new System.Drawing.Point(84, 35);
+            this.tlpFileRow.Location = new System.Drawing.Point(84, 37);
             this.tlpFileRow.Margin = new System.Windows.Forms.Padding(0);
             this.tlpFileRow.Name = "tlpFileRow";
             this.tlpFileRow.RowCount = 1;
-            this.tlpFileRow.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpFileRow.Size = new System.Drawing.Size(938, 35);
+            this.tlpFileRow.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpFileRow.Size = new System.Drawing.Size(938, 38);
             this.tlpFileRow.TabIndex = 3;
             // 
             // txtFilePath
@@ -224,8 +218,8 @@ namespace MoImport
             this.txtFilePath.AllowDrop = true;
             this.txtFilePath.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right)));
             this.txtFilePath.BackColor = System.Drawing.SystemColors.Window;
-            this.txtFilePath.Location = new System.Drawing.Point(3, 5);
-            this.txtFilePath.Margin = new System.Windows.Forms.Padding(3, 5, 6, 5);
+            this.txtFilePath.Location = new System.Drawing.Point(3, 7);
+            this.txtFilePath.Margin = new System.Windows.Forms.Padding(3, 4, 6, 4);
             this.txtFilePath.Name = "txtFilePath";
             this.txtFilePath.ReadOnly = true;
             this.txtFilePath.Size = new System.Drawing.Size(577, 24);
@@ -236,7 +230,7 @@ namespace MoImport
             // btnBrowse
             // 
             this.btnBrowse.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.btnBrowse.Location = new System.Drawing.Point(589, 3);
+            this.btnBrowse.Location = new System.Drawing.Point(589, 5);
             this.btnBrowse.Margin = new System.Windows.Forms.Padding(3, 3, 6, 3);
             this.btnBrowse.Name = "btnBrowse";
             this.btnBrowse.Size = new System.Drawing.Size(110, 28);
@@ -249,8 +243,8 @@ namespace MoImport
             // 
             this.lblSheetTitle.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblSheetTitle.AutoSize = true;
-            this.lblSheetTitle.Location = new System.Drawing.Point(710, 9);
-            this.lblSheetTitle.Margin = new System.Windows.Forms.Padding(6, 6, 3, 6);
+            this.lblSheetTitle.Location = new System.Drawing.Point(710, 10);
+            this.lblSheetTitle.Margin = new System.Windows.Forms.Padding(6, 4, 3, 4);
             this.lblSheetTitle.Name = "lblSheetTitle";
             this.lblSheetTitle.Size = new System.Drawing.Size(61, 17);
             this.lblSheetTitle.TabIndex = 2;
@@ -262,8 +256,8 @@ namespace MoImport
             this.cboSheet.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboSheet.Enabled = false;
             this.cboSheet.FormattingEnabled = true;
-            this.cboSheet.Location = new System.Drawing.Point(777, 5);
-            this.cboSheet.Margin = new System.Windows.Forms.Padding(3, 5, 3, 5);
+            this.cboSheet.Location = new System.Drawing.Point(777, 6);
+            this.cboSheet.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.cboSheet.Name = "cboSheet";
             this.cboSheet.Size = new System.Drawing.Size(158, 25);
             this.cboSheet.TabIndex = 3;
@@ -271,45 +265,39 @@ namespace MoImport
             // 
             // grpMoInfo
             // 
-            this.grpMoInfo.AutoSize = true;
-            this.grpMoInfo.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.grpMoInfo.Controls.Add(this.tlpMoInfoOuter);
             this.grpMoInfo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.grpMoInfo.Location = new System.Drawing.Point(13, 120);
+            this.grpMoInfo.Location = new System.Drawing.Point(13, 123);
             this.grpMoInfo.Margin = new System.Windows.Forms.Padding(3, 3, 3, 6);
             this.grpMoInfo.Name = "grpMoInfo";
-            this.grpMoInfo.Padding = new System.Windows.Forms.Padding(8, 6, 8, 8);
-            this.grpMoInfo.Size = new System.Drawing.Size(1038, 92);
+            this.grpMoInfo.Padding = new System.Windows.Forms.Padding(8, 6, 8, 6);
+            this.grpMoInfo.Size = new System.Drawing.Size(1038, 143);
             this.grpMoInfo.TabIndex = 1;
             this.grpMoInfo.TabStop = false;
             this.grpMoInfo.Text = "2. 工令主檔資訊與操作";
             // 
             // tlpMoInfoOuter
             // 
-            this.tlpMoInfoOuter.AutoSize = true;
-            this.tlpMoInfoOuter.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.tlpMoInfoOuter.ColumnCount = 2;
+            this.tlpMoInfoOuter.ColumnCount = 1;
             this.tlpMoInfoOuter.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpMoInfoOuter.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
             this.tlpMoInfoOuter.Controls.Add(this.tlpMoInfoGrid, 0, 0);
-            this.tlpMoInfoOuter.Controls.Add(this.flpActions, 1, 0);
+            this.tlpMoInfoOuter.Controls.Add(this.flpActions, 0, 1);
             this.tlpMoInfoOuter.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpMoInfoOuter.Location = new System.Drawing.Point(8, 22);
             this.tlpMoInfoOuter.Name = "tlpMoInfoOuter";
-            this.tlpMoInfoOuter.RowCount = 1;
-            this.tlpMoInfoOuter.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpMoInfoOuter.Size = new System.Drawing.Size(1022, 62);
+            this.tlpMoInfoOuter.RowCount = 2;
+            this.tlpMoInfoOuter.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 62F));
+            this.tlpMoInfoOuter.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 50F));
+            this.tlpMoInfoOuter.Size = new System.Drawing.Size(1022, 115);
             this.tlpMoInfoOuter.TabIndex = 0;
             // 
             // tlpMoInfoGrid
             // 
-            this.tlpMoInfoGrid.AutoSize = true;
-            this.tlpMoInfoGrid.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.tlpMoInfoGrid.ColumnCount = 6;
             this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36F));
-            this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
             this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 34F));
+            this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
+            this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 36F));
             this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.AutoSize));
             this.tlpMoInfoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 30F));
             this.tlpMoInfoGrid.Controls.Add(this.lblTargetTableCap, 0, 0);
@@ -326,12 +314,12 @@ namespace MoImport
             this.tlpMoInfoGrid.Controls.Add(this.lblScanDateVal, 5, 1);
             this.tlpMoInfoGrid.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpMoInfoGrid.Location = new System.Drawing.Point(0, 0);
-            this.tlpMoInfoGrid.Margin = new System.Windows.Forms.Padding(0, 0, 10, 0);
+            this.tlpMoInfoGrid.Margin = new System.Windows.Forms.Padding(0);
             this.tlpMoInfoGrid.Name = "tlpMoInfoGrid";
             this.tlpMoInfoGrid.RowCount = 2;
-            this.tlpMoInfoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpMoInfoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.AutoSize));
-            this.tlpMoInfoGrid.Size = new System.Drawing.Size(486, 62);
+            this.tlpMoInfoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpMoInfoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpMoInfoGrid.Size = new System.Drawing.Size(1022, 62);
             this.tlpMoInfoGrid.TabIndex = 0;
             // 
             // lblTargetTableCap
@@ -339,158 +327,163 @@ namespace MoImport
             this.lblTargetTableCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblTargetTableCap.AutoSize = true;
             this.lblTargetTableCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblTargetTableCap.Location = new System.Drawing.Point(3, 6);
-            this.lblTargetTableCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblTargetTableCap.Location = new System.Drawing.Point(3, 7);
+            this.lblTargetTableCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblTargetTableCap.Name = "lblTargetTableCap";
-            this.lblTargetTableCap.Size = new System.Drawing.Size(75, 17);
+            this.lblTargetTableCap.Size = new System.Drawing.Size(83, 17);
             this.lblTargetTableCap.TabIndex = 0;
             this.lblTargetTableCap.Text = "目標資料表：";
             // 
             // lblTargetTableVal
             // 
-            this.lblTargetTableVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblTargetTableVal.AutoSize = true;
+            this.lblTargetTableVal.AutoEllipsis = true;
+            this.lblTargetTableVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblTargetTableVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblTargetTableVal.Location = new System.Drawing.Point(84, 6);
-            this.lblTargetTableVal.Margin = new System.Windows.Forms.Padding(3, 6, 10, 6);
+            this.lblTargetTableVal.Location = new System.Drawing.Point(92, 2);
+            this.lblTargetTableVal.Margin = new System.Windows.Forms.Padding(3, 2, 10, 2);
             this.lblTargetTableVal.Name = "lblTargetTableVal";
-            this.lblTargetTableVal.Size = new System.Drawing.Size(14, 17);
+            this.lblTargetTableVal.Size = new System.Drawing.Size(244, 27);
             this.lblTargetTableVal.TabIndex = 1;
             this.lblTargetTableVal.Text = "-";
+            this.lblTargetTableVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblMoNoCap
             // 
             this.lblMoNoCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblMoNoCap.AutoSize = true;
             this.lblMoNoCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblMoNoCap.Location = new System.Drawing.Point(175, 6);
-            this.lblMoNoCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblMoNoCap.Location = new System.Drawing.Point(349, 7);
+            this.lblMoNoCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblMoNoCap.Name = "lblMoNoCap";
-            this.lblMoNoCap.Size = new System.Drawing.Size(75, 17);
+            this.lblMoNoCap.Size = new System.Drawing.Size(70, 17);
             this.lblMoNoCap.TabIndex = 2;
             this.lblMoNoCap.Text = "標準工令：";
             // 
             // lblMoNoVal
             // 
-            this.lblMoNoVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblMoNoVal.AutoSize = true;
+            this.lblMoNoVal.AutoEllipsis = true;
+            this.lblMoNoVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblMoNoVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblMoNoVal.Location = new System.Drawing.Point(256, 6);
-            this.lblMoNoVal.Margin = new System.Windows.Forms.Padding(3, 6, 10, 6);
+            this.lblMoNoVal.Location = new System.Drawing.Point(425, 2);
+            this.lblMoNoVal.Margin = new System.Windows.Forms.Padding(3, 2, 10, 2);
             this.lblMoNoVal.Name = "lblMoNoVal";
-            this.lblMoNoVal.Size = new System.Drawing.Size(14, 17);
+            this.lblMoNoVal.Size = new System.Drawing.Size(260, 27);
             this.lblMoNoVal.TabIndex = 3;
             this.lblMoNoVal.Text = "-";
+            this.lblMoNoVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblValidCountCap
             // 
             this.lblValidCountCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblValidCountCap.AutoSize = true;
             this.lblValidCountCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblValidCountCap.Location = new System.Drawing.Point(342, 6);
-            this.lblValidCountCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblValidCountCap.Location = new System.Drawing.Point(698, 7);
+            this.lblValidCountCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblValidCountCap.Name = "lblValidCountCap";
-            this.lblValidCountCap.Size = new System.Drawing.Size(75, 17);
+            this.lblValidCountCap.Size = new System.Drawing.Size(70, 17);
             this.lblValidCountCap.TabIndex = 4;
             this.lblValidCountCap.Text = "有效筆數：";
             // 
             // lblValidCountVal
             // 
-            this.lblValidCountVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblValidCountVal.AutoSize = true;
+            this.lblValidCountVal.AutoEllipsis = true;
+            this.lblValidCountVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblValidCountVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblValidCountVal.Location = new System.Drawing.Point(423, 6);
-            this.lblValidCountVal.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblValidCountVal.Location = new System.Drawing.Point(774, 2);
+            this.lblValidCountVal.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.lblValidCountVal.Name = "lblValidCountVal";
-            this.lblValidCountVal.Size = new System.Drawing.Size(14, 17);
+            this.lblValidCountVal.Size = new System.Drawing.Size(245, 27);
             this.lblValidCountVal.TabIndex = 5;
             this.lblValidCountVal.Text = "-";
+            this.lblValidCountVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblModelCap
             // 
             this.lblModelCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblModelCap.AutoSize = true;
             this.lblModelCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblModelCap.Location = new System.Drawing.Point(3, 35);
-            this.lblModelCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblModelCap.Location = new System.Drawing.Point(3, 38);
+            this.lblModelCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblModelCap.Name = "lblModelCap";
-            this.lblModelCap.Size = new System.Drawing.Size(75, 17);
+            this.lblModelCap.Size = new System.Drawing.Size(92, 17);
             this.lblModelCap.TabIndex = 6;
             this.lblModelCap.Text = "機種(model)：";
             // 
             // lblModelVal
             // 
-            this.lblModelVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblModelVal.AutoSize = true;
+            this.lblModelVal.AutoEllipsis = true;
+            this.lblModelVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblModelVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblModelVal.Location = new System.Drawing.Point(84, 35);
-            this.lblModelVal.Margin = new System.Windows.Forms.Padding(3, 6, 10, 6);
+            this.lblModelVal.Location = new System.Drawing.Point(92, 33);
+            this.lblModelVal.Margin = new System.Windows.Forms.Padding(3, 2, 10, 2);
             this.lblModelVal.Name = "lblModelVal";
-            this.lblModelVal.Size = new System.Drawing.Size(14, 17);
+            this.lblModelVal.Size = new System.Drawing.Size(244, 27);
             this.lblModelVal.TabIndex = 7;
             this.lblModelVal.Text = "-";
+            this.lblModelVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblPnCap
             // 
             this.lblPnCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblPnCap.AutoSize = true;
             this.lblPnCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblPnCap.Location = new System.Drawing.Point(175, 35);
-            this.lblPnCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblPnCap.Location = new System.Drawing.Point(349, 38);
+            this.lblPnCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblPnCap.Name = "lblPnCap";
-            this.lblPnCap.Size = new System.Drawing.Size(75, 17);
+            this.lblPnCap.Size = new System.Drawing.Size(68, 17);
             this.lblPnCap.TabIndex = 8;
             this.lblPnCap.Text = "料號(pn)：";
             // 
             // lblPnVal
             // 
-            this.lblPnVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblPnVal.AutoSize = true;
+            this.lblPnVal.AutoEllipsis = true;
+            this.lblPnVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblPnVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblPnVal.Location = new System.Drawing.Point(256, 35);
-            this.lblPnVal.Margin = new System.Windows.Forms.Padding(3, 6, 10, 6);
+            this.lblPnVal.Location = new System.Drawing.Point(425, 33);
+            this.lblPnVal.Margin = new System.Windows.Forms.Padding(3, 2, 10, 2);
             this.lblPnVal.Name = "lblPnVal";
-            this.lblPnVal.Size = new System.Drawing.Size(14, 17);
+            this.lblPnVal.Size = new System.Drawing.Size(260, 27);
             this.lblPnVal.TabIndex = 9;
             this.lblPnVal.Text = "-";
+            this.lblPnVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblScanDateCap
             // 
             this.lblScanDateCap.Anchor = System.Windows.Forms.AnchorStyles.Left;
             this.lblScanDateCap.AutoSize = true;
             this.lblScanDateCap.ForeColor = System.Drawing.Color.DimGray;
-            this.lblScanDateCap.Location = new System.Drawing.Point(342, 35);
-            this.lblScanDateCap.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblScanDateCap.Location = new System.Drawing.Point(698, 38);
+            this.lblScanDateCap.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.lblScanDateCap.Name = "lblScanDateCap";
-            this.lblScanDateCap.Size = new System.Drawing.Size(75, 17);
+            this.lblScanDateCap.Size = new System.Drawing.Size(70, 17);
             this.lblScanDateCap.TabIndex = 10;
             this.lblScanDateCap.Text = "建單時間：";
             // 
             // lblScanDateVal
             // 
-            this.lblScanDateVal.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.lblScanDateVal.AutoSize = true;
+            this.lblScanDateVal.AutoEllipsis = true;
+            this.lblScanDateVal.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblScanDateVal.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
-            this.lblScanDateVal.Location = new System.Drawing.Point(423, 35);
-            this.lblScanDateVal.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
+            this.lblScanDateVal.Location = new System.Drawing.Point(774, 33);
+            this.lblScanDateVal.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.lblScanDateVal.Name = "lblScanDateVal";
-            this.lblScanDateVal.Size = new System.Drawing.Size(14, 17);
+            this.lblScanDateVal.Size = new System.Drawing.Size(245, 27);
             this.lblScanDateVal.TabIndex = 11;
             this.lblScanDateVal.Text = "-";
+            this.lblScanDateVal.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // flpActions
             // 
-            this.flpActions.Anchor = System.Windows.Forms.AnchorStyles.Right;
-            this.flpActions.AutoSize = true;
-            this.flpActions.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             this.flpActions.Controls.Add(this.btnValidate);
             this.flpActions.Controls.Add(this.btnImport);
             this.flpActions.Controls.Add(this.btnExportErrors);
             this.flpActions.Controls.Add(this.btnReset);
-            this.flpActions.Location = new System.Drawing.Point(496, 8);
-            this.flpActions.Margin = new System.Windows.Forms.Padding(0, 6, 0, 6);
+            this.flpActions.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flpActions.Location = new System.Drawing.Point(0, 62);
+            this.flpActions.Margin = new System.Windows.Forms.Padding(0);
             this.flpActions.Name = "flpActions";
-            this.flpActions.Size = new System.Drawing.Size(526, 46);
+            this.flpActions.Padding = new System.Windows.Forms.Padding(0, 4, 0, 0);
+            this.flpActions.Size = new System.Drawing.Size(1022, 53);
             this.flpActions.TabIndex = 1;
             this.flpActions.WrapContents = false;
             // 
@@ -501,8 +494,8 @@ namespace MoImport
             this.btnValidate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnValidate.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.btnValidate.ForeColor = System.Drawing.Color.White;
-            this.btnValidate.Location = new System.Drawing.Point(4, 4);
-            this.btnValidate.Margin = new System.Windows.Forms.Padding(4);
+            this.btnValidate.Location = new System.Drawing.Point(3, 7);
+            this.btnValidate.Margin = new System.Windows.Forms.Padding(3, 3, 8, 3);
             this.btnValidate.Name = "btnValidate";
             this.btnValidate.Size = new System.Drawing.Size(135, 38);
             this.btnValidate.TabIndex = 0;
@@ -518,8 +511,8 @@ namespace MoImport
             this.btnImport.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnImport.Font = new System.Drawing.Font("Microsoft JhengHei UI", 9.5F, System.Drawing.FontStyle.Bold);
             this.btnImport.ForeColor = System.Drawing.Color.White;
-            this.btnImport.Location = new System.Drawing.Point(147, 4);
-            this.btnImport.Margin = new System.Windows.Forms.Padding(4);
+            this.btnImport.Location = new System.Drawing.Point(149, 7);
+            this.btnImport.Margin = new System.Windows.Forms.Padding(3, 3, 8, 3);
             this.btnImport.Name = "btnImport";
             this.btnImport.Size = new System.Drawing.Size(145, 38);
             this.btnImport.TabIndex = 1;
@@ -530,8 +523,8 @@ namespace MoImport
             // btnExportErrors
             // 
             this.btnExportErrors.Enabled = false;
-            this.btnExportErrors.Location = new System.Drawing.Point(300, 4);
-            this.btnExportErrors.Margin = new System.Windows.Forms.Padding(4);
+            this.btnExportErrors.Location = new System.Drawing.Point(305, 7);
+            this.btnExportErrors.Margin = new System.Windows.Forms.Padding(3, 3, 8, 3);
             this.btnExportErrors.Name = "btnExportErrors";
             this.btnExportErrors.Size = new System.Drawing.Size(115, 38);
             this.btnExportErrors.TabIndex = 2;
@@ -541,8 +534,8 @@ namespace MoImport
             // 
             // btnReset
             // 
-            this.btnReset.Location = new System.Drawing.Point(423, 4);
-            this.btnReset.Margin = new System.Windows.Forms.Padding(4);
+            this.btnReset.Location = new System.Drawing.Point(431, 7);
+            this.btnReset.Margin = new System.Windows.Forms.Padding(3, 3, 3, 3);
             this.btnReset.Name = "btnReset";
             this.btnReset.Size = new System.Drawing.Size(95, 38);
             this.btnReset.TabIndex = 3;
@@ -556,7 +549,7 @@ namespace MoImport
             this.pnlBanner.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlBanner.Controls.Add(this.lblBanner);
             this.pnlBanner.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlBanner.Location = new System.Drawing.Point(13, 218);
+            this.pnlBanner.Location = new System.Drawing.Point(13, 272);
             this.pnlBanner.Margin = new System.Windows.Forms.Padding(3, 0, 3, 6);
             this.pnlBanner.Name = "pnlBanner";
             this.pnlBanner.Size = new System.Drawing.Size(1038, 40);
@@ -564,6 +557,7 @@ namespace MoImport
             // 
             // lblBanner
             // 
+            this.lblBanner.AutoEllipsis = true;
             this.lblBanner.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblBanner.Font = new System.Drawing.Font("Microsoft JhengHei UI", 10.5F, System.Drawing.FontStyle.Bold);
             this.lblBanner.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(26)))), ((int)(((byte)(62)))), ((int)(((byte)(114)))));
@@ -580,11 +574,11 @@ namespace MoImport
             this.tabMain.Controls.Add(this.tabPreview);
             this.tabMain.Controls.Add(this.tabErrors);
             this.tabMain.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabMain.Location = new System.Drawing.Point(13, 267);
+            this.tabMain.Location = new System.Drawing.Point(13, 321);
             this.tabMain.Margin = new System.Windows.Forms.Padding(3, 3, 3, 6);
             this.tabMain.Name = "tabMain";
             this.tabMain.SelectedIndex = 0;
-            this.tabMain.Size = new System.Drawing.Size(1038, 380);
+            this.tabMain.Size = new System.Drawing.Size(1038, 326);
             this.tabMain.TabIndex = 3;
             // 
             // tabPreview
@@ -593,7 +587,7 @@ namespace MoImport
             this.tabPreview.Location = new System.Drawing.Point(4, 26);
             this.tabPreview.Name = "tabPreview";
             this.tabPreview.Padding = new System.Windows.Forms.Padding(4);
-            this.tabPreview.Size = new System.Drawing.Size(1030, 350);
+            this.tabPreview.Size = new System.Drawing.Size(1030, 296);
             this.tabPreview.TabIndex = 0;
             this.tabPreview.Text = "待匯入資料預覽";
             this.tabPreview.UseVisualStyleBackColor = true;
@@ -613,7 +607,7 @@ namespace MoImport
             this.dgvPreview.ReadOnly = true;
             this.dgvPreview.RowHeadersVisible = false;
             this.dgvPreview.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvPreview.Size = new System.Drawing.Size(1022, 342);
+            this.dgvPreview.Size = new System.Drawing.Size(1022, 288);
             this.dgvPreview.TabIndex = 0;
             // 
             // tabErrors
@@ -622,7 +616,7 @@ namespace MoImport
             this.tabErrors.Location = new System.Drawing.Point(4, 26);
             this.tabErrors.Name = "tabErrors";
             this.tabErrors.Padding = new System.Windows.Forms.Padding(4);
-            this.tabErrors.Size = new System.Drawing.Size(1030, 350);
+            this.tabErrors.Size = new System.Drawing.Size(1030, 296);
             this.tabErrors.TabIndex = 1;
             this.tabErrors.Text = "問題定位明細";
             this.tabErrors.UseVisualStyleBackColor = true;
@@ -642,7 +636,7 @@ namespace MoImport
             this.dgvErrors.ReadOnly = true;
             this.dgvErrors.RowHeadersVisible = false;
             this.dgvErrors.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvErrors.Size = new System.Drawing.Size(1022, 342);
+            this.dgvErrors.Size = new System.Drawing.Size(1022, 288);
             this.dgvErrors.TabIndex = 0;
             // 
             // statusStrip
@@ -707,7 +701,6 @@ namespace MoImport
             this.tlpMain.ResumeLayout(false);
             this.tlpMain.PerformLayout();
             this.grpInput.ResumeLayout(false);
-            this.grpInput.PerformLayout();
             this.tlpInput.ResumeLayout(false);
             this.tlpInput.PerformLayout();
             this.flpMoRow.ResumeLayout(false);
@@ -715,9 +708,7 @@ namespace MoImport
             this.tlpFileRow.ResumeLayout(false);
             this.tlpFileRow.PerformLayout();
             this.grpMoInfo.ResumeLayout(false);
-            this.grpMoInfo.PerformLayout();
             this.tlpMoInfoOuter.ResumeLayout(false);
-            this.tlpMoInfoOuter.PerformLayout();
             this.tlpMoInfoGrid.ResumeLayout(false);
             this.tlpMoInfoGrid.PerformLayout();
             this.flpActions.ResumeLayout(false);
@@ -779,5 +770,6 @@ namespace MoImport
         private System.Windows.Forms.ToolStripProgressBar progressBar;
         private System.Windows.Forms.ToolStripStatusLabel lblLastAction;
         private System.Windows.Forms.ToolStripStatusLabel btnOpenLogDir;
+        private System.Windows.Forms.ToolTip toolTipMain;
     }
 }

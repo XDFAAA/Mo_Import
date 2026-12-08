@@ -633,35 +633,47 @@ namespace MoImport
 
         private void DisplayMoMasterInfo(PrecheckResult result)
         {
-            lblTargetTableVal.Text = result.Route != null ? result.Route.WipTableFullName : "-";
-            lblValidCountVal.Text = result.IsSuccess ? result.PreviewRows.Count.ToString("N0", CultureInfo.InvariantCulture) + " 筆" : "0 筆";
+            SetInfoLabelValue(lblTargetTableVal, result.Route != null ? result.Route.WipTableFullName : "-");
+            SetInfoLabelValue(lblValidCountVal, result.IsSuccess ? result.PreviewRows.Count.ToString("N0", CultureInfo.InvariantCulture) + " 筆" : "0 筆");
 
             if (result.MoRecord != null)
             {
-                lblMoNoVal.Text = result.MoRecord.MoNo ?? "-";
-                lblModelVal.Text = result.MoRecord.Model ?? "-";
-                lblPnVal.Text = result.MoRecord.FicSku ?? "-";
-                lblScanDateVal.Text = result.MoRecord.KeyinDate.HasValue
-                    ? result.MoRecord.KeyinDate.Value.ToString("yyyy-MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture)
-                    : "-";
+                SetInfoLabelValue(lblMoNoVal, result.MoRecord.MoNo ?? "-");
+                SetInfoLabelValue(lblModelVal, result.MoRecord.Model ?? "-");
+                SetInfoLabelValue(lblPnVal, result.MoRecord.FicSku ?? "-");
+                SetInfoLabelValue(
+                    lblScanDateVal,
+                    result.MoRecord.KeyinDate.HasValue
+                        ? result.MoRecord.KeyinDate.Value.ToString("yyyy-MM-dd HH:mm:ss.fff", CultureInfo.InvariantCulture)
+                        : "-");
             }
             else
             {
-                lblMoNoVal.Text = "-";
-                lblModelVal.Text = "-";
-                lblPnVal.Text = "-";
-                lblScanDateVal.Text = "-";
+                SetInfoLabelValue(lblMoNoVal, "-");
+                SetInfoLabelValue(lblModelVal, "-");
+                SetInfoLabelValue(lblPnVal, "-");
+                SetInfoLabelValue(lblScanDateVal, "-");
             }
         }
 
         private void ClearMoMasterDisplay()
         {
-            lblTargetTableVal.Text = "-";
-            lblMoNoVal.Text = "-";
-            lblValidCountVal.Text = "-";
-            lblModelVal.Text = "-";
-            lblPnVal.Text = "-";
-            lblScanDateVal.Text = "-";
+            SetInfoLabelValue(lblTargetTableVal, "-");
+            SetInfoLabelValue(lblMoNoVal, "-");
+            SetInfoLabelValue(lblValidCountVal, "-");
+            SetInfoLabelValue(lblModelVal, "-");
+            SetInfoLabelValue(lblPnVal, "-");
+            SetInfoLabelValue(lblScanDateVal, "-");
+        }
+
+        private void SetInfoLabelValue(Label label, string text)
+        {
+            string value = string.IsNullOrEmpty(text) ? "-" : text;
+            label.Text = value;
+            if (toolTipMain != null)
+            {
+                toolTipMain.SetToolTip(label, value == "-" ? string.Empty : value);
+            }
         }
 
         private void BindPreview(List<WipImportRow> rows)
@@ -712,6 +724,7 @@ namespace MoImport
             pnlBanner.BackColor = Color.FromArgb(232, 240, 254);
             lblBanner.ForeColor = Color.FromArgb(26, 62, 114);
             lblBanner.Text = text;
+            SetBannerToolTip(text);
         }
 
         private void SetBannerRunning(string text)
@@ -719,6 +732,7 @@ namespace MoImport
             pnlBanner.BackColor = Color.FromArgb(255, 243, 205);
             lblBanner.ForeColor = Color.FromArgb(133, 100, 4);
             lblBanner.Text = text;
+            SetBannerToolTip(text);
         }
 
         private void SetBannerSuccess(string text)
@@ -726,6 +740,7 @@ namespace MoImport
             pnlBanner.BackColor = Color.FromArgb(209, 231, 221);
             lblBanner.ForeColor = Color.FromArgb(15, 81, 50);
             lblBanner.Text = text;
+            SetBannerToolTip(text);
         }
 
         private void SetBannerError(string text)
@@ -733,6 +748,15 @@ namespace MoImport
             pnlBanner.BackColor = Color.FromArgb(248, 215, 218);
             lblBanner.ForeColor = Color.FromArgb(132, 32, 41);
             lblBanner.Text = text;
+            SetBannerToolTip(text);
+        }
+
+        private void SetBannerToolTip(string text)
+        {
+            if (toolTipMain != null)
+            {
+                toolTipMain.SetToolTip(lblBanner, text ?? string.Empty);
+            }
         }
 
         private void UpdateLastAction(string summary)
